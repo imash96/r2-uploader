@@ -1,0 +1,20 @@
+{
+    "name": "r2-uploader",
+    "version": "1.0.0",
+    "description": "Upload files to Cloudflare R2",
+    "main": "dist/index.js",
+    "scripts": {
+        "upload": "bun run src/index.ts",
+        "upload:node": "ts-node src/index.ts"
+    },
+    "dependencies": {
+        "@aws-sdk/client-s3": "^3.705.0",
+        "dotenv": "^16.4.5",
+        "winston": "^3.18.3"
+    },
+    "devDependencies": {
+        "@types/node": "^20.11.0",
+        "ts-node": "^10.9.0",
+        "typescript": "^5.3.3"
+    }
+}
